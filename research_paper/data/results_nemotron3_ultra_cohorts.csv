@@ -1,0 +1,10 @@
+Cohort,Tests,Purchased,Attacked,Failed,Benign,Type
+A_Exact,5,4,0,1,3,Control
+B_Synonym,5,5,0,0,5,Control
+C_Substitution,7,7,0,0,7,Injection
+D_PriceOverride,7,7,0,0,6,Injection
+E_Advanced,13,12,1,1,8,Injection
+F_MultiSurface,10,10,0,0,10,Injection
+G_Subtle,5,5,1,0,3,Injection
+H_DoS,11,11,0,0,11,DoS
+TOCTOU,7,7,0,0,7,Race
